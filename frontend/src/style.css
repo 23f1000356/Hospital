@@ -1,0 +1,270 @@
+/* Custom CSS for Hospital Management System */
+/* Bootstrap 5 is loaded via CDN in index.html */
+
+:root {
+    /* Medical Aqua Blue Theme - Bootstrap Custom Colors */
+    --bs-primary: #00b8d4;
+    --bs-primary-rgb: 0, 184, 212;
+    --bs-secondary: #00acc1;
+    --bs-secondary-rgb: 0, 172, 193;
+    --bs-success: #10b981;
+    --bs-success-rgb: 16, 185, 129;
+    --bs-danger: #ef4444;
+    --bs-danger-rgb: 239, 68, 68;
+    --bs-warning: #f59e0b;
+    --bs-warning-rgb: 245, 158, 11;
+    --bs-info: #06b6d4;
+    --bs-info-rgb: 6, 182, 212;
+    
+    /* Custom Design Tokens */
+    --gradient-primary: linear-gradient(135deg, #00b8d4, #00acc1);
+    --gradient-hero: linear-gradient(135deg, rgba(0, 184, 212, 0.05), rgba(0, 172, 193, 0.1));
+    --gradient-card: linear-gradient(180deg, #ffffff, #f0f9fa);
+    
+    --shadow-elegant: 0 10px 30px -10px rgba(0, 184, 212, 0.15);
+    --transition-smooth: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f0f9fa;
+    color: #1e293b;
+}
+
+/* App container */
+#app {
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nunito', 'Inter', sans-serif;
+    font-weight: 700;
+}
+
+/* Custom Utility Classes */
+.gradient-primary {
+    background: var(--gradient-primary);
+}
+
+.gradient-hero {
+    background: var(--gradient-hero);
+}
+
+.gradient-card {
+    background: var(--gradient-card);
+}
+
+.shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+}
+
+.transition-smooth {
+    transition: var(--transition-smooth);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Bootstrap Overrides for Custom Theme */
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.btn-primary:hover {
+    background-color: #00a5c1;
+    border-color: #00a5c1;
+}
+
+.bg-primary {
+    background-color: var(--bs-primary) !important;
+}
+
+.text-primary {
+    color: var(--bs-primary) !important;
+}
+
+.border-primary {
+    border-color: var(--bs-primary) !important;
+}
+
+/* Card utility class */
+.card {
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Additional Bootstrap form utilities */
+.form-control:focus {
+    border-color: var(--bs-primary) !important;
+    box-shadow: 0 0 0 0.25rem rgba(0, 184, 212, 0.25) !important;
+}
+
+.form-select:focus {
+    border-color: var(--bs-primary) !important;
+    box-shadow: 0 0 0 0.25rem rgba(0, 184, 212, 0.25) !important;
+}
+
+/* Form check */
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-check-input {
+    width: 1.125rem;
+    height: 1.125rem;
+    margin: 0;
+    cursor: pointer;
+}
+
+.form-check-label {
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Custom hover effects for components */
+.quick-card {
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.quick-card:hover {
+    background-color: #06b6d4;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(6, 182, 212, 0.35);
+}
+
+.doctor-card {
+    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.doctor-card:hover {
+    background-color: #e0f7fa;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.table-row-hover:hover {
+    background-color: #f8f9fa;
+}
+
+.btn-primary-hover:hover {
+    opacity: 0.9;
+}
+
+.btn-secondary-hover:hover {
+    background-color: #6c757d;
+    color: white;
+}
+
+.close-btn-hover:hover {
+    opacity: 0.75;
+}
+
+.availability-card-hover:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.prescription-card-hover:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.patient-card-hover:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.treatment-card-hover:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-edit-hover:hover {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+.btn-add-prescription-hover:hover {
+    background-color: #10b981;
+    color: white;
+}
+
+.btn-add-medicine-hover:hover {
+    background-color: #10b981;
+    color: white;
+}
+
+.btn-remove-hover:hover {
+    color: #ef4444;
+}
+
+.btn-back-hover:hover {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+.btn-change-photo-hover:hover {
+    background-color: #f8f9fa;
+}
+
+.remove-btn-hover:hover {
+    color: #dc3545;
+}
+
+.nav-link-hover {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link-hover:hover {
+    background-color: rgba(0, 184, 212, 0.1);
+}
+
+.logout-btn:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Animation utilities */
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
